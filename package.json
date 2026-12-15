@@ -1,0 +1,36 @@
+{
+  "name": "dsh-type-text",
+  "version": "0.2.0",
+  "private": true,
+  "description": "生成式输入：把一段文字（含中文）用 SendInput + KEYEVENTF_UNICODE 注入当前前台窗口。只打字、不点鼠标，不碰剪贴板。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "type-text",
+    "sendinput",
+    "windows"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "README.md",
+    "LICENSE",
+    "NOTICE"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/lx00924-lx/dsh-type-text.git"
+  },
+  "bugs": {
+    "url": "https://github.com/lx00924-lx/dsh-type-text/issues"
+  },
+  "homepage": "https://github.com/lx00924-lx/dsh-type-text",
+  "license": "Apache-2.0",
+  "author": "lx00924-lx"
+}
